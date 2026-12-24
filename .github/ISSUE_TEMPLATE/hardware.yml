@@ -1,0 +1,41 @@
+name: Touchpad compatibility
+description: Request support for a controller or share a compatibility result.
+title: "[Hardware] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tauchpad+ currently looks for ASUF1203. A laptop model can ship with several controllers.
+        Share the controller ID only. Leave out serial numbers, device instance paths and settings files.
+  - type: input
+    id: laptop
+    attributes:
+      label: Laptop model
+      placeholder: "ASUS TUF Gaming A15 FA506NF"
+    validations:
+      required: true
+  - type: input
+    id: controller
+    attributes:
+      label: Touchpad controller ID
+      description: Open Device Manager, select the touchpad and check Properties → Details → Hardware IDs.
+      placeholder: "ASUF1203 or unknown"
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: What does the editor show?
+      options:
+        - Device missing
+        - Connected but touches are missing
+        - Touches appear in the wrong position
+        - Preview works correctly
+        - I have not tried it yet
+    validations:
+      required: true
+  - type: textarea
+    id: observations
+    attributes:
+      label: Additional details
+      description: Include your Windows version, Tauchpad+ version and the physical size of the active surface if known.

@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest an improvement to Tauchpad+.
+title: "[Feature] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe a specific situation where the current behavior gets in your way.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: How should it work?
+      description: Give an example of a gesture, setting or interaction and the result you expect.
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: What do you do today?
+      description: Mention any workarounds you have tried.

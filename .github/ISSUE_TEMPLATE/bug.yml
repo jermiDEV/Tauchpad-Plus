@@ -1,0 +1,53 @@
+name: Bug report
+description: Report a problem with gestures, the editor or app switching.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before testing a launch, send the editor to the tray. While focused, the editor only previews gestures.
+        Please remove personal paths and window titles from screenshots.
+  - type: input
+    id: version
+    attributes:
+      label: Tauchpad+ version and Windows build
+      placeholder: "Tauchpad+ 2.0.0, Windows 11"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did the problem occur?
+      options:
+        - Touchpad detection
+        - Zone editor or settings
+        - Hold or double tap
+        - App picker
+        - Launching or focusing an app
+        - Tray or startup
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Include the zone, gesture timing and whether the editor was focused or in the tray.
+      placeholder: |
+        1. Assign an open app to the top-left zone.
+        2. Choose a 600 ms hold and send the editor to the tray.
+        3. Hold for one second, then lift.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what did you expect?
+      description: For gesture issues, mention whether the zone flashed in preview mode.
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Laptop model and touchpad controller
+      placeholder: "ASUS TUF Gaming A15 FA506NF, ASUF1203"
