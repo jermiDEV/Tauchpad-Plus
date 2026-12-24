@@ -121,6 +121,8 @@ Tauchpad+ tries to restore a minimized window and give it focus once. Switching 
 
 See the [contributor guide](CONTRIBUTING.md) to build the app, run the tests or work on touchpad support.
 
+[![Windows build and tests](https://github.com/jermiDEV/Tauchpad-Plus/actions/workflows/windows.yml/badge.svg?branch=main)](https://github.com/jermiDEV/Tauchpad-Plus/actions/workflows/windows.yml)
+
 ## License
 
 [MIT](LICENSE) © 2026 Tauchpad+ contributors.

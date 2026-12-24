@@ -19,7 +19,7 @@ dotnet publish .\src\Tauchpad.csproj -c Release -r win-x64 --self-contained true
 
 ## Run the tests
 
-The [test suite](tests/Check.csproj) runs on Windows. The offline checks work without the ASUS touchpad.
+The [test suite](tests/Check.csproj) runs on Windows. The same offline checks run on GitHub Actions and work without the ASUS touchpad.
 
 ```powershell
 dotnet build .\tests\Check.csproj -c Release --configfile .\NuGet.Config
